@@ -37,37 +37,37 @@ This gives your customers a lot more information within the app.
 
 <!-- START_HIDDEN_IN_GITHUB
 <Tabs
-defaultValue="vipps"
-groupId="brand"
+defaultValue="norway"
+groupId="region"
 values={[
-{label: 'Vipps', value: 'vipps'},
-{label: 'MobilePay', value: 'mobilepay'},
+{label: 'Norway', value: 'norway'},
+{label: 'Denmark and Finland', value: 'denmark-finland'},
 ]}>
-<TabItem value="vipps">
+<TabItem value="norway">
 
-![Vipps badges](docs/images/companion-badges.png)
+![Product page badges, Norway](docs/images/companion-badges.png)
 
-![Vipps receipts](docs/images/receipt.png)
+![Receipt in the app, Norway](docs/images/receipt.png)
 
 </TabItem>
-<TabItem value="mobilepay">
+<TabItem value="denmark-finland">
 
-![MobilePay badge](docs/images/mobilepay-badge.png)
+![Product page badge, Denmark](docs/images/mobilepay-badge.png)
 
 </TabItem>
 </Tabs>
 END_HIDDEN_IN_GITHUB -->
 
 <!-- START_COMMENT -->
-Vipps:
+Norway:
 
-![Vipps badges](docs/images/companion-badges.png)
+![Product page badges, Norway](docs/images/companion-badges.png)
 
-![Vipps receipts](docs/images/receipt.png)
+![Receipt in the app, Norway](docs/images/receipt.png)
 
-MobilePay:
+Denmark and Finland:
 
-![MobilePay badge](docs/images/mobilepay-badge.png)
+![Product page badge, Denmark](docs/images/mobilepay-badge.png)
 <!-- END_COMMENT -->
 
 ## Support
