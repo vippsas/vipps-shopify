@@ -1,6 +1,6 @@
 <!-- START_METADATA
 ---
-title: Vipps/MobilePay Shopify Plugins FAQ
+title: Shopify plugins FAQ
 description: Common questions and solutions for Vipps/MobilePay Shopify payment integration.
 pagination_next: null
 pagination_prev: null
