@@ -1,6 +1,6 @@
 <!-- START_METADATA
 ---
-title: Vipps/MobilePay Companion app for Shopify
+title: Companion app for Shopify
 sidebar_position: 1
 description: Add trusted payment branding and enhanced order details to your Shopify store.
 pagination_next: null
