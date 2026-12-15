@@ -37,20 +37,20 @@ This gives your customers a lot more information within the app.
 
 <!-- START_HIDDEN_IN_GITHUB
 <Tabs
-defaultValue="norway-sweden"
+defaultValue="orange"
 groupId="region"
 values={[
-{label: 'Norway and Sweden', value: 'norway-sweden'},
-{label: 'Denmark and Finland', value: 'denmark-finland'},
+{label: 'Vipps (orange)', value: 'orange'},
+{label: 'Vipps (blue)', value: 'blue'},
 ]}>
-<TabItem value="norway-sweden">
+<TabItem value="orange">
 
 ![Product page badges, Norway](docs/images/companion-badges.png)
 
 ![Receipt in the app, Norway](docs/images/receipt.png)
 
 </TabItem>
-<TabItem value="denmark-finland">
+<TabItem value="blue">
 
 ![Product page badge, Denmark](docs/images/mobilepay-badge.png)
 
@@ -59,13 +59,13 @@ values={[
 END_HIDDEN_IN_GITHUB -->
 
 <!-- START_COMMENT -->
-Norway and Sweden:
+Vipps (orange):
 
 ![Product page badges, Norway](docs/images/companion-badges.png)
 
 ![Receipt in the app, Norway](docs/images/receipt.png)
 
-Denmark and Finland:
+Vipps (blue):
 
 ![Product page badge, Denmark](docs/images/mobilepay-badge.png)
 <!-- END_COMMENT -->
