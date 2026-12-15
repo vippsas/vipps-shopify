@@ -35,40 +35,16 @@ This will help you build trust in your store. Many merchants have requested this
 (e.g., product image, price details, shipping, tax, total price).
 This gives your customers a lot more information within the app.
 
-<!-- START_HIDDEN_IN_GITHUB
-<Tabs
-defaultValue="norway-sweden"
-groupId="region"
-values={[
-{label: 'Norway and Sweden', value: 'norway-sweden'},
-{label: 'Denmark and Finland', value: 'denmark-finland'},
-]}>
-<TabItem value="norway-sweden">
+Norway:
 
 ![Product page badges, Norway](docs/images/companion-badges.png)
 
 ![Receipt in the app, Norway](docs/images/receipt.png)
 
-</TabItem>
-<TabItem value="denmark-finland">
+Denmark:
 
 ![Product page badge, Denmark](docs/images/mobilepay-badge.png)
 
-</TabItem>
-</Tabs>
-END_HIDDEN_IN_GITHUB -->
-
-<!-- START_COMMENT -->
-Norway and Sweden:
-
-![Product page badges, Norway](docs/images/companion-badges.png)
-
-![Receipt in the app, Norway](docs/images/receipt.png)
-
-Denmark and Finland:
-
-![Product page badge, Denmark](docs/images/mobilepay-badge.png)
-<!-- END_COMMENT -->
 
 ## Support
 
