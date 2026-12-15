@@ -37,13 +37,13 @@ This gives your customers a lot more information within the app.
 
 <!-- START_HIDDEN_IN_GITHUB
 <Tabs
-defaultValue="norway"
+defaultValue="norway-sweden"
 groupId="region"
 values={[
-{label: 'Norway', value: 'norway'},
+{label: 'Norway and Sweden', value: 'norway-sweden'},
 {label: 'Denmark and Finland', value: 'denmark-finland'},
 ]}>
-<TabItem value="norway">
+<TabItem value="norway-sweden">
 
 ![Product page badges, Norway](docs/images/companion-badges.png)
 
@@ -59,7 +59,7 @@ values={[
 END_HIDDEN_IN_GITHUB -->
 
 <!-- START_COMMENT -->
-Norway:
+Norway and Sweden:
 
 ![Product page badges, Norway](docs/images/companion-badges.png)
 
